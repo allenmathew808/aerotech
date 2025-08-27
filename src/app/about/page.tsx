@@ -224,50 +224,50 @@ export default function AboutPage() {
                 </div>
               </div>
 
-              {/* Map */}
-              <div className="aspect-video rounded-lg overflow-hidden border border-slate-200">
-                <a 
-                  href="https://maps.google.com/?q=484+Champagne+Drive+North+York+ON+M3J+2T9+Canada" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="block w-full h-full bg-gradient-to-br from-slate-100 to-slate-200 hover:from-slate-200 hover:to-slate-300 transition-colors"
-                >
-                  <div className="w-full h-full flex items-center justify-center">
-                    <div className="text-center space-y-3">
-                      <div className="w-16 h-16 mx-auto bg-accent/10 rounded-full flex items-center justify-center">
-                        <svg
-                          className="w-8 h-8 text-accent"
-                          fill="none"
-                          stroke="currentColor"
-                          viewBox="0 0 24 24"
-                        >
-                          <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth={1.5}
-                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                          />
-                          <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth={1.5}
-                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                          />
-                        </svg>
-                      </div>
-                      <p className="text-sm font-medium text-slate-600">
-                        {siteConfig.address.street}
-                      </p>
-                      <p className="text-sm font-medium text-slate-600">
-                        {siteConfig.address.city}, {siteConfig.address.province} {siteConfig.address.postalCode}
-                      </p>
-                      <p className="text-xs text-slate-500">
-                        Click to view on Google Maps
-                      </p>
-                    </div>
-                  </div>
-                </a>
-              </div>
+               {/* Map */}
+               <div className="aspect-video rounded-lg overflow-hidden border border-slate-200">
+                 <a 
+                   href="https://maps.google.com/?q=484+Champagne+Drive+North+York+ON+M3J+2T9+Canada" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   className="block w-full h-full bg-gradient-to-br from-slate-100 to-slate-200 hover:from-slate-200 hover:to-slate-300 transition-colors"
+                 >
+                   <div className="w-full h-full flex items-center justify-center">
+                     <div className="text-center space-y-3">
+                       <div className="w-16 h-16 mx-auto bg-accent/10 rounded-full flex items-center justify-center">
+                         <svg
+                           className="w-8 h-8 text-accent"
+                           fill="none"
+                           stroke="currentColor"
+                           viewBox="0 0 24 24"
+                         >
+                           <path
+                             strokeLinecap="round"
+                             strokeLinejoin="round"
+                             strokeWidth={1.5}
+                             d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                           />
+                           <path
+                             strokeLinecap="round"
+                             strokeLinejoin="round"
+                             strokeWidth={1.5}
+                             d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                           />
+                         </svg>
+                       </div>
+                       <p className="text-sm font-medium text-slate-600">
+                         {siteConfig.address.street}
+                       </p>
+                       <p className="text-sm font-medium text-slate-600">
+                         {siteConfig.address.city}, {siteConfig.address.province} {siteConfig.address.postalCode}
+                       </p>
+                       <p className="text-xs text-slate-500">
+                         Click to view on Google Maps
+                       </p>
+                     </div>
+                   </div>
+                 </a>
+               </div>
             </CardContent>
           </Card>
         </div>
